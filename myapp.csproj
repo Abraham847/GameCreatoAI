@@ -6,4 +6,15 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Compile Remove="GameCreatorAI_Project/**" />
+    <Content Remove="GameCreatorAI_Project/**" />
+    <EmbeddedResource Remove="GameCreatorAI_Project/**" />
+    <None Remove="GameCreatorAI_Project/**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="GameCreatorAI_Project\GameCreatorAI.csproj" />
+  </ItemGroup>
+
 </Project>

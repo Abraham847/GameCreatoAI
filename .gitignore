@@ -1,0 +1,33 @@
+
+# Dependencies
+/packages/
+/node_modules/
+
+# Mac
+.DS_Store
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+build/
+Build/
+
+# Rider
+.idea/
+
+# User-specific files
+*.DotSettings.user
+
+# Others
+*.log
+*.tlog
+*.tar.gz

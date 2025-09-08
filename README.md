@@ -1,10 +1,16 @@
-# .NET API Service Starter
+# GameCreatorAI Project
 
-This is a minimal .NET API service starter based on [Google Cloud Run Quickstart](https://cloud.google.com/run/docs/quickstarts/build-and-deploy/deploy-dotnet-service).
+This is a Windows Forms application that needs to be run in a Windows environment.
 
-## Getting Started
+## How to Run
 
-Server should run automatically when starting a workspace. To run manually, run:
-```sh
-dotnet watch --urls=http://localhost:3000
-```
+1.  **Open the project in Visual Studio:**
+    *   Download the project files to your Windows computer.
+    *   Open Visual Studio.
+    *   Click on "Open a project or solution".
+    *   Navigate to the project folder and select the `GameCreatorAI_Project/GameCreatorAI.sln` file.
+
+2.  **Run the application:**
+    *   Once the project is loaded, press the `F5` key or click on the green "Start" button in the Visual Studio toolbar.
+
+This will build and run the application, and you should see the main window of the GameCreatorAI program.
